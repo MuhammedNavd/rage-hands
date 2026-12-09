@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RedHands.Game/RedHands.Game.csproj" />
+    <Project Path="src/RedHands.Api/RedHands.Api.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/RedHands.Vectors/RedHands.Vectors.csproj" />
+  </Folder>
+</Solution>
